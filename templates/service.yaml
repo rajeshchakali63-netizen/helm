@@ -10,7 +10,7 @@ spec:
   type: {{ .Values.service.type }}
   selector:
     app: nginx
-    purpose: helm demo
+    purpose: helm-demo
   ports:
     - protocol: TCP
       port: 80 #service port

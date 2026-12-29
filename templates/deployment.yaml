@@ -4,19 +4,19 @@ metadata:
   name: nginx
   labels:
     app: nginx
-    purpose: helm demo
+    purpose: helm-demo
 spec:
   replicas: {{ .Values.deployment.replicas }}
   selector:
     matchLabels: 
       app: nginx
-      purpose: helm demo
+      purpose: helm-demo
 
   template:
     metadata:
       labels:
         app: nginx
-        purpose: helm demo
+        purpose: helm-demo
 
     spec:
       containers:
